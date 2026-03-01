@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cart | Boundless Books</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Boundless Books</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="upload.html">Upload Book</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html" class="btn">Login</a></li>
+    </ul>
+  </nav>
+
+  <!-- Cart Hero -->
+  <section class="cart-hero">
+    <h1>Your Shopping Cart</h1>
+    <p>Review your selected books and proceed to checkout.</p>
+  </section>
+
+  <!-- Cart Items -->
+  <section class="cart-section">
+    <div class="cart-grid">
+
+      <!-- Cart Item Example -->
+      <div class="cart-item">
+        <img src="https://images.unsplash.com/photo-1549893075-7f8e28e79f20" alt="Book cover">
+        <div class="cart-content">
+          <h3>The Forgotten Letters</h3>
+          <p>Author: Jane Doe</p>
+          <p>Price: $15.99</p>
+          <div class="cart-actions">
+            <label>Quantity:
+              <input type="number" min="1" value="1">
+            </label>
+            <button class="remove-btn">Remove</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="cart-item">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f" alt="Book cover">
+        <div class="cart-content">
+          <h3>Voices of the 1920s</h3>
+          <p>Author: John Smith</p>
+          <p>Price: $12.49</p>
+          <div class="cart-actions">
+            <label>Quantity:
+              <input type="number" min="1" value="1">
+            </label>
+            <button class="remove-btn">Remove</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Cart Total -->
+    <div class="cart-total">
+      <h3>Total: $28.48</h3>
+      <button class="checkout-btn">Proceed to Checkout</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Boundless Books</p>
+  </footer>
+
+</body>
+</html>

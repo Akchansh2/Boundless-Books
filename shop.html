@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shop | Boundless Books</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Boundless Books</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="upload.html">Upload Book</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="login.html" class="btn">Login</a></li>
+    </ul>
+  </nav>
+
+  <!-- Shop Hero -->
+  <section class="archive-hero">
+    <h1>Discover Your Favorite Books</h1>
+    <p>Filter books by category and explore new stories.</p>
+  </section>
+
+  <!-- Category Filter -->
+  <section class="category-filter">
+    <button class="filter-btn active" onclick="filterBooks('all')">All</button>
+    <button class="filter-btn" onclick="filterBooks('fiction')">Fiction</button>
+    <button class="filter-btn" onclick="filterBooks('nonfiction')">Non-Fiction</button>
+    <button class="filter-btn" onclick="filterBooks('fantasy')">Fantasy</button>
+    <button class="filter-btn" onclick="filterBooks('memoir')">Memoir</button>
+    <button class="filter-btn" onclick="filterBooks('biography')">Biography</button>
+    <button class="filter-btn" onclick="filterBooks('romance')">Romance</button>
+    <button class="filter-btn" onclick="filterBooks('thriller')">Thriller</button>
+    <button class="filter-btn" onclick="filterBooks('business')">Business</button>
+    <button class="filter-btn" onclick="filterBooks('science')">Science</button>
+  </section>
+
+  <!-- Books Grid -->
+  <section class="archive-grid">
+
+    <div class="story-card" data-category="fiction">
+      <img src="https://unsplash.com/s/photos/book-cover" alt="The Midnight Library">
+      <div class="story-content">
+        <h3>The Midnight Library</h3>
+        <p>Author: Matt Haig</p>
+        <p>Price: $14.99</p>
+        <a href="cart.html">Add to Cart</a>
+      </div>
+    </div>
+
+    <div class="story-card" data-category="nonfiction">
+      <img src="https://unsplash.com/s/photos/book-cover" alt="Atomic Habits">
+      <div class="story-content">
+        <h3>Atomic Habits</h3>
+        <p>Author: James Clear</p>
+        <p>Price: $12.50–$14.29</p>
+        <a href="cart.html">Add to Cart</a>
+      </div>
+    </div>
+
+    <div class="story-card" data-category="science">
+      <img src="https://unsplash.com/s/photos/science-book" alt="Project Hail Mary">
+      <div class="story-content">
+        <h3>Project Hail Mary</h3>
+        <p>Author: Andy Weir</p>
+        <p>Price: $15.99–$16.99</p>
+        <a href="cart.html">Add to Cart</a>
+      </div>
+    </div>
+
+    <div class="story-card" data-category="fantasy">
+      <img src="https://unsplash.com/s/photos/fantasy-book" alt="Fourth Wing">
+      <div class="story-content">
+        <h3>Fourth Wing</h3>
+        <p>Author: Rebecca Yarros</p>
+        <p>Price: $13.50–$13.75</p>
+        <a href="cart.html">Add to Cart</a>
+      </div>
+    </div>
+
+    <div class="story-card" data-category="memoir">
+      <img src="https://unsplash.com/s/photos/memoir-book" alt="I’m Glad My Mom Died">
+      <div class="story-content">
+        <h3>I’m Glad My Mom Died</h3>
+        <p>Author: Jennette McCurdy</p>
+        <p>Price: $11.99</p>
+        <a href="cart.html">Add to Cart</a>
+      </div>
+    </div>
+
+    <div class="story-card" data-category="nonfiction">
+      <img src="https://unsplash.com/s/photos/non-fiction-book" alt="The Body">
+      <div class="story-content">
+        <h3>The Body</h3>
+        <p>Author: Bill Bryson</p>
+        <p>Price: $15.99</p>
+        <a href="cart.html">Add to Cart</a>
+      </div>
+    </div>
+
+    <div class="story-card" data-category="fantasy">
+      <img src="https://unsplash.com/s/photos/book-cover" alt="Iron Flame">
+      <div class="story-content">
+        <h3>Iron Flame</h3>
+        <p>Author: Rebecca Yarros</p>
+        <p>Price: $14.25</p>
+        <a href="cart.html">Add to Cart</a>
+      </div>
+    </div>
+
+    <div class="story-card" data-category="biography">
+      <img src="https://unsplash.com/s/photos/biography-book" alt="Just as I Am">
+      <div class="story-content">
+        <h3>Just as I Am</h3>
+        <p>Author: Cicely Tyson</p>
+        <p>Price: $10.99</p>
+        <a href="cart.html">Add to Cart</a>
+      </div>
+    </div>
+
+    <div class="story-card" data-category="fiction">
+      <img src="https://unsplash.com/s/photos/book-cover" alt="Where the Crawdads Sing">
+      <div class="story-content">
+        <h3>Where the Crawdads Sing</h3>
+        <p>Author: Delia Owens</p>
+        <p>Price: ~$9.99</p>
+        <a href="cart.html">Add to Cart</a>
+      </div>
+    </div>
+
+    <div class="story-card" data-category="business">
+      <img src="https://unsplash.com/s/photos/business-book" alt="The Psychology of Money">
+      <div class="story-content">
+        <h3>The Psychology of Money</h3>
+        <p>Author: Morgan Housel</p>
+        <p>Price: ~$13.49</p>
+        <a href="cart.html">Add to Cart</a>
+      </div>
+    </div>
+
+    <div class="story-card" data-category="thriller">
+      <img src="https://unsplash.com/s/photos/thriller-book" alt="The Silent Patient">
+      <div class="story-content">
+        <h3>The Silent Patient</h3>
+        <p>Author: Alex Michaelides</p>
+        <p>Price: ~$12.99</p>
+        <a href="cart.html">Add to Cart</a>
+      </div>
+    </div>
+
+    <div class="story-card" data-category="romance">
+      <img src="https://unsplash.com/s/photos/romance-book" alt="It Ends With Us">
+      <div class="story-content">
+        <h3>It Ends With Us</h3>
+        <p>Author: Colleen Hoover</p>
+        <p>Price: ~$9.99</p>
+        <a href="cart.html">Add to Cart</a>
+      </div>
+    </div>
+
+    <div class="story-card" data-category="biography">
+      <img src="https://unsplash.com/s/photos/biography-book" alt="Greenlights">
+      <div class="story-content">
+        <h3>Greenlights</h3>
+        <p>Author: Matthew McConaughey</p>
+        <p>Price: ~$15.99</p>
+        <a href="cart.html">Add to Cart</a>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>© 2026 Boundless Books</p>
+  </footer>
+
+  <!-- JS for Filtering -->
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const books = document.querySelectorAll('.story-card');
+
+    function filterBooks(category) {
+      books.forEach(book => {
+        if (category === 'all' || book.dataset.category === category) {
+          book.style.display = 'block';
+        } else {
+          book.style.display = 'none';
+        }
+      });
+
+      // Highlight active button
+      buttons.forEach(btn => btn.classList.remove('active'));
+      event.target.classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
